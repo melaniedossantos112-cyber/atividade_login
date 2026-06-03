@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8d0f2; /* Fundo verde-oliva bem clarinho */
+}
+
+.login-container {
+    background-color: #ffffff;
+    border-top: 8px solid #dc1154; /* Borda roxa superior */
+    padding: 40px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 24px rgba(206, 7, 123, 0.12);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.login-header h2 {
+    color: #283618; /* Verde-folha escuro */
+    font-size: 26px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.login-header p {
+    color: #d81556; /* Roxo/vinho */
+    font-size: 14px;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #283618;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Estilização dos campos de texto (Email e Senha) */
+.input-group input[type="email"],
+.input-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color:#f8d0f2; /* Muda para a cor da borda superior ao clicar */
+}
+
+/* Alinhamento do "Lembrar de mim" e "Esqueceu a senha" */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.remember-me {
+    color: #e60697;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.forgot-password {
+    color: #e60697;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Estilização do Botão de Entrar */
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #ed115e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #f4bc73; /* Escurece um pouco ao passar o mouse */
+}

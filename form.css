@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8d0f2; /* Fundo verde-oliva bem clarinho */
+    padding: 40px 20px; /* Garante espaço nas laterais e topo em telas menores */
+}
+
+h2 {
+    color: #283618; /* Verde-folha escuro */
+    font-size: 26px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-align: center;
+}
+
+form {
+    background-color: #ffffff;
+    border-top: 8px solid #df8fba; /* Borda roxa superior */
+    padding: 40px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 500px; /* Um pouco mais largo por conta dos dados de endereço */
+    box-shadow: 0 8px 24px rgba(30, 20, 104, 0.12);
+}
+
+label {
+    display: block;
+    color: #283618;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Estilização de TODOS os tipos de campos de entrada do formulário */
+input[type="text"],
+input[type="date"],
+input[type="tel"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    margin-top: 6px;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #e8b282; /* Muda para roxo ao clicar no campo */
+    background-color:  #ed115e; /* Dá um leve destaque ao fundo do campo ativo */
+}
+
+/* Estilização do Botão */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color:  #ed115e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #f4bc73; /* Escurece o roxo ao passar o mouse */
+}
+
